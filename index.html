@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quran Memorization Tracker</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Firebase SDKs (v8 compatible using compat) -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Quran Memorization Tracker</h1>
+
+    <!-- Login Section -->
+    <div id="authDiv">
+      <button id="loginBtn">Login with Google</button>
+    </div>
+
+    <!-- Main App Section -->
+    <div id="app" style="display:none;">
+      <p id="welcomeMsg"></p>
+
+      <label for="module">Choose Module:</label>
+      <select id="module">
+        <option value="">--Select Module--</option>
+      </select>
+
+      <label for="spot">Choose Spot:</label>
+      <select id="spot" disabled>
+        <option value="">--Select Spot--</option>
+      </select>
+
+      <div id="quran-lines" class="quran-lines"></div>
+      <div id="motivation" class="motivation"></div>
+
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </div>
+
+  <!-- Your Script -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+/* ---------- Base Styles ---------- */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f3f3f3;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* center vertically */
+  height: 100vh;       /* full viewport height */
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  background-color: #e6e6e6;
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #2a5d34;
+}
+
+label {
+  display: block;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  display: block;
+  margin: 20px auto 0 auto; /* center horizontally */
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2a5d34;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.quran-lines {
+  margin-top: 20px;
+}
+
+.quran-line {
+  background-color: #fff;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+}
+
+.quran-line.recited {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.motivation {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #2a5d34;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ---------- Center Login Section ---------- */
+#authDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 200px; /* adjust if needed */
+}
+
+/* ---------- Responsive Styles ---------- */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+    max-width: 90%;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  select, button {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .quran-line {
+    font-size: 16px;
+    padding: 8px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .quran-line input[type="checkbox"] {
+    margin-top: 5px;
+  }
+
+  .motivation {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  select, button {
+    font-size: 13px;
+    padding: 6px;
+  }
+
+  .quran-line {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  .motivation {
+    font-size: 14px;
+  }
+}
